@@ -4,6 +4,10 @@ All notable changes to this repository are documented here. Format follows [Keep
 
 ## [Unreleased]
 
+### Changed
+
+- The estate licence: unified on Apache-2.0 across the fourteen-repository core estate and the publication surface (CR-046, ADR-0013).
+
 ## [0.2.0] - 2026-11-06
 
 ### Added
