@@ -392,7 +392,9 @@ This programme is not self-contained and does not pretend to be.
   (`https://github.com/Zero-TAF`). The mapping direction is one-way from
   each side: Zero-TAF defines the trust architecture; this programme
   realises it as a profile. Neither estate copies the other. Recorded by
-  CR-038.
+  CR-038; the clause-level binding map (ZT ↔ SEC ↔ TG) is published at
+  `https://github.com/Zero-TAF/ztaf-bindings/blob/main/mappings/aop.md` and
+  accepted by CR-048.
 
 ## 6. Authority ladder summary
 
